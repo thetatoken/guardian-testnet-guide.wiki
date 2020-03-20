@@ -6,6 +6,13 @@ Go to the user home directory
 cd
 ```
 
+Show directory contents
+
+```bash
+ls
+# theta
+```
+
 Go to the theta directory
 
 ```
@@ -17,13 +24,6 @@ Show current path
 ```bash
 pwd
 # /home/<username>/theta
-```
-
-Show directory contents
-
-```bash
-ls
-# theta
 ```
 
 Theta folder tree

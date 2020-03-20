@@ -6,11 +6,17 @@ Go to the user home directory
 cd
 ```
 
+Go to the theta directory
+
+```
+cd theta
+```
+
 Show current path
 
 ```bash
 pwd
-# /home/<username>
+# /home/<username>/theta
 ```
 
 Show directory contents

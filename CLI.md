@@ -1,13 +1,6 @@
 # Directories
 
-
-Set Theta as home directory
-
-```
-export PATH=$PATH:~/theta/bin
-```
-
-Go to Theta home directory
+Go to the user home directory
 
 ```
 cd
